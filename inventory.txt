@@ -1,0 +1,5 @@
+Laptop,999.99,10
+Smartphone,499.99,20
+Headphones,199.99,14
+Smartwatch,299.99,5
+Tablet,399.99,8
